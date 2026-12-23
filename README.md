@@ -18,4 +18,4 @@
 
 ### 📊 My GitHub Stats
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=romiisromie&theme=flat&mode=daily)
+![GitHub Streak](https://streak-stats.demolab.com/?user=romiisromie&theme=flat&mode=daily&hide_border=false)
